@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-heading: 'DM Sans', system-ui, sans-serif;
+  --color-bg: #ffffff;
+  --color-text: #1f1f1f;
+  --color-text-secondary: #555555;
+  --color-text-muted: #888888;
+  --color-link: #ff6b6b;
+  --color-border: #f0f0f0;
+  --color-tag-bg: #fff0f0;
+  --color-tag-text: #cc4444;
+  --color-code-bg: #f7f7f7;
+}

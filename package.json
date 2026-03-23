@@ -1,0 +1,15 @@
+{
+  "name": "softglowclub",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --port 9001",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^5.7.10",
+    "@supabase/supabase-js": "^2.49.1"
+  }
+}
